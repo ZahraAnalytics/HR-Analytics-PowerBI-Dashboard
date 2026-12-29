@@ -5,7 +5,7 @@ To understand the workforce and find which groups of employees leave the company
 
 ## Dataset used
 - <a href="https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset">IBM HR Analytics Employee Attrition (fictional data, 1,470 employees)</a>
-- <a href="HR_Analytics_Dashboard.pbix">Power BI file</a>
+- <a href="HR%20Analytics%20Dashboard.pbix">Power BI file</a>
 
 ## Questions (KPIs)
 - How many employees are there, and how many have left?
